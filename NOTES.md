@@ -19,5 +19,5 @@ Revision pass: trimmed every candidate that needed a setup clause,
 kept only beats a coworker would recognize from real work, and checked
 the rhythm aloud — short, short, twist.
 
-Length check: 107 characters, comfortably inside the gate, tight enough
+Length check: 105 characters, comfortably inside the gate, tight enough
 to read in one breath and quote from memory.

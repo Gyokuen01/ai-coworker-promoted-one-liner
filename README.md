@@ -25,5 +25,5 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-`main.py` writes the single line (107 characters, inside the 1–120 gate)
+`main.py` writes the single line (105 characters, inside the 1–120 gate)
 to `/output/entry.txt` as UTF-8 with no trailing newline.
